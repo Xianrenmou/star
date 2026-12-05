@@ -1,0 +1,6 @@
+{
+  "name": "3D 点阵触碰",
+  "description": "原创中性 3D 点阵人形触碰交互原型，支持独立配件切换、防误触手势与局部光波反馈。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
